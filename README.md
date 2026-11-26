@@ -109,6 +109,8 @@
 <!-- featured:projects:start -->
 | Project | Description | Stack | Stars |
 |:---|:---|:---|:---|
+| **[alg-help-auto](https://github.com/ItzRza/alg-help-auto)** | _No description yet_ | `Batchfile` | ⭐ 0 |
+| **[alg-helper](https://github.com/ItzRza/alg-helper)** | _No description yet_ | `JavaScript` | ⭐ 0 |
 | **[Traffic-Controller](https://github.com/ItzRza/Traffic-Controller)** | _No description yet_ | `Python` | ⭐ 0 |
 | **[RepCoun](https://github.com/ItzRza/RepCoun)** | _No description yet_ | `JavaScript` | ⭐ 0 |
 | **[Front-end](https://github.com/ItzRza/Front-end)** | Front-end github repository | `HTML` | ⭐ 0 |
