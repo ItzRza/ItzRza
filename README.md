@@ -109,8 +109,8 @@
 <!-- featured:projects:start -->
 | Project | Description | Stack | Stars |
 |:---|:---|:---|:---|
-| **[alg-helper](https://github.com/ItzRza/alg-helper)** | _No description yet_ | `JavaScript` | ⭐ 0 |
 | **[CyberDeck](https://github.com/ItzRza/CyberDeck)** | _No description yet_ | `Python` | ⭐ 0 |
+| **[alg-helper](https://github.com/ItzRza/alg-helper)** | _No description yet_ | `JavaScript` | ⭐ 0 |
 | **[alg-help-auto](https://github.com/ItzRza/alg-help-auto)** | _No description yet_ | `Batchfile` | ⭐ 0 |
 | **[Traffic-Controller](https://github.com/ItzRza/Traffic-Controller)** | _No description yet_ | `Python` | ⭐ 0 |
 | **[RepCoun](https://github.com/ItzRza/RepCoun)** | _No description yet_ | `JavaScript` | ⭐ 0 |
