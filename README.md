@@ -109,7 +109,7 @@
 <!-- featured:projects:start -->
 | Project | Description | Stack | Stars |
 |:---|:---|:---|:---|
-| **[Hebrow](https://github.com/ItzRza/Hebrow)** | _No description yet_ | — | ⭐ 0 |
+| **[Hebrow](https://github.com/ItzRza/Hebrow)** | _No description yet_ | `TypeScript` | ⭐ 0 |
 | **[CyberDeck](https://github.com/ItzRza/CyberDeck)** | _No description yet_ | `Python` | ⭐ 0 |
 | **[alg-helper](https://github.com/ItzRza/alg-helper)** | _No description yet_ | `JavaScript` | ⭐ 0 |
 | **[alg-help-auto](https://github.com/ItzRza/alg-help-auto)** | _No description yet_ | `Batchfile` | ⭐ 0 |
